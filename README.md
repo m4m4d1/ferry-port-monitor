@@ -36,7 +36,7 @@ official use.
 ## Roadmap this week
 
 - [x] Mon: scaffold, ports, crossings and data model
-- [ ] Tue: crossing simulator and storage
+- [x] Tue: crossing simulator and storage
 - [ ] Wed: REST API, waiting times and alerts
 - [ ] Thu: dashboard
 - [ ] Fri: map and alerts panel
