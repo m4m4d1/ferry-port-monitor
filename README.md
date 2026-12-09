@@ -37,7 +37,7 @@ official use.
 
 - [x] Mon: scaffold, ports, crossings and data model
 - [x] Tue: crossing simulator and storage
-- [ ] Wed: REST API, waiting times and alerts
+- [x] Wed: REST API, waiting times and alerts
 - [ ] Thu: dashboard
 - [ ] Fri: map and alerts panel
 - [ ] Sat: Docker, tests and documentation
