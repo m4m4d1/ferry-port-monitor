@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferry &amp; Port Queue Monitor · Indonesia</title>
+<meta name="description" content="Indonesian ferry crossings: departures, vehicle queues, estimated waiting times and weather holds.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="logo" aria-hidden="true">⚓&#xFE0E;</div>
+    <div class="title">
+      <h1><span class="t-en">Ferry &amp; Port Queue Monitor</span><span class="t-id">Pemantau Antrean Penyeberangan &amp; Pelabuhan</span></h1>
+      <p><span class="t-en">Merak–Bakauheni · Ketapang–Gilimanuk · Padangbai–Lembar · Bajoe–Kolaka</span><span class="t-id">Merak–Bakauheni · Ketapang–Gilimanuk · Padangbai–Lembar · Bajoe–Kolaka</span></p>
+    </div>
+    <div class="top-right">
+      <span class="pill demo-pill"><span class="t-en">Demo · simulated data</span><span class="t-id">Demo · data simulasi</span></span>
+      <span class="pill peak-pill" id="peak"></span>
+      <span class="pill" id="updated">…</span>
+      <button class="lang" type="button" aria-label="Switch language"><span data-l="en">EN</span><span data-l="id">ID</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="kpis" id="kpis" aria-label="Summary"></section>
+
+  <section class="grid">
+    <div class="panel">
+      <h2><span class="t-en">Ports</span><span class="t-id">Pelabuhan</span><span class="muted"><span class="t-en">click a row for details</span><span class="t-id">klik baris untuk detail</span></span></h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr>
+            <th><span class="t-en">Port</span><span class="t-id">Pelabuhan</span></th>
+            <th>Status</th>
+            <th class="num"><span class="cat c-car"></span><span class="t-en">Cars</span><span class="t-id">Mobil</span></th>
+            <th class="num"><span class="cat c-truck"></span><span class="t-en">Trucks</span><span class="t-id">Truk</span></th>
+            <th class="num"><span class="cat c-motorcycle"></span><span class="t-en">Motos</span><span class="t-id">Motor</span></th>
+            <th class="num"><span class="t-en">Wait</span><span class="t-id">Tunggu</span></th>
+            <th class="num"><span class="t-en">Waves</span><span class="t-id">Gelombang</span></th>
+          </tr></thead>
+          <tbody id="port-rows"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel" id="detail">
+      <div class="detail-head">
+        <div>
+          <h3 id="d-name">…</h3>
+          <div class="muted" id="d-where"></div>
+          <div id="d-status"></div>
+        </div>
+        <div class="big-index"><b id="d-wait">–</b><div class="muted"><span class="t-en">estimated wait</span><span class="t-id">perkiraan waktu tunggu</span></div></div>
+      </div>
+      <div id="d-banner"></div>
+      <div class="params" id="d-params"></div>
+      <div class="next" id="d-next"></div>
+      <div class="chart-box"><canvas id="d-chart" aria-label="Vehicle queue and wave height over the last 72 hours"></canvas></div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="panel">
+      <h2><span class="t-en">Departure board</span><span class="t-id">Papan keberangkatan</span><span class="muted"><span class="t-en">next 3 h (grey), then the last 12 h</span><span class="t-id">3 jam ke depan (abu-abu), lalu 12 jam terakhir</span></span></h2>
+      <div class="table-wrap tall">
+        <table class="board">
+          <thead><tr>
+            <th><span class="t-en">Time</span><span class="t-id">Waktu</span></th>
+            <th><span class="t-en">From → to</span><span class="t-id">Dari → ke</span></th>
+            <th><span class="t-en">Vessel</span><span class="t-id">Kapal</span></th>
+            <th>Status</th>
+            <th><span class="t-en">Load</span><span class="t-id">Muatan</span></th>
+          </tr></thead>
+          <tbody id="board-rows"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2><span class="t-en">Crossings and vessels</span><span class="t-id">Lintasan dan kapal</span><span class="muted"><span class="t-en">last 24 h</span><span class="t-id">24 jam terakhir</span></span></h2>
+      <div class="routes" id="routes"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="t-en">Real ports, fictional vessels, simulated data. Sailing limits are configurable assumptions (BMKG wave classes); the harbourmaster decides. Open source (MIT).</span>
+  <span class="t-id">Pelabuhan nyata, kapal fiktif, data simulasi. Batas pelayaran adalah asumsi yang dapat diatur (kelas gelombang BMKG); syahbandar yang memutuskan. Sumber terbuka (MIT).</span>
+  <a href="https://github.com/m4m4d1/ferry-port-monitor">GitHub</a>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
