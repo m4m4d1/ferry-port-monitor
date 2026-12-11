@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Map of ports (colour by status, size by queue) and crossings (dashed when on hold), and a 24-hour alerts panel.
 - Bilingual (EN/ID) dashboard: summary, port table, port detail with 72-hour queue and wave chart, departure board,
   crossings and vessels.
 - REST API: ports, history, crossings, departures, summary, alerts and an observation ingest endpoint (`/docs` for details).
