@@ -1,7 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.0.0
 
+First release.
+
+- Live demo on GitHub Pages, built from a static snapshot of the API (`python -m app.export_demo`).
 - Dockerfile, tests for the observation ingest endpoint and API key, and full documentation.
 - Map of ports (colour by status, size by queue) and crossings (dashed when on hold), and a 24-hour alerts panel.
 - Bilingual (EN/ID) dashboard: summary, port table, port detail with 72-hour queue and wave chart, departure board,

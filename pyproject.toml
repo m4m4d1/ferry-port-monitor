@@ -1,6 +1,6 @@
 [project]
 name = "ferry-port-monitor"
-version = "0.1.0"
+version = "1.0.0"
 description = "Ferry & Port Queue Monitor for Indonesian ferry crossings"
 requires-python = ">=3.10"
 license = { text = "MIT" }

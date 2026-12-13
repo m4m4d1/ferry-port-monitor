@@ -10,6 +10,8 @@ long waits and suspended sailings.
 > Week 7 of Nusantara Intel: one new open-source
 > information system for Indonesia every week, built in public one step per day.
 
+**Live demo:** https://m4m4d1.github.io/ferry-port-monitor/ (simulated data)
+
 ## Features
 
 - **4 crossings, 8 ports**: Merak–Bakauheni (Selat Sunda), Ketapang–Gilimanuk (Selat Bali),
@@ -126,7 +128,7 @@ The ports are real, the vessels are fictional and every number is simulated: cro
 fleet sizes, deck capacity and demand are illustrative, not operator data. Verify the weather
 limits and holiday dates before official use.
 
-## Roadmap this week
+## Built this week
 
 - [x] Mon: scaffold, ports, crossings and data model
 - [x] Tue: crossing simulator and storage
@@ -134,7 +136,7 @@ limits and holiday dates before official use.
 - [x] Thu: dashboard
 - [x] Fri: map and alerts panel
 - [x] Sat: Docker, tests and documentation
-- [ ] Sun: live demo and v1.0 release
+- [x] Sun: live demo and v1.0 release
 
 ## License
 
